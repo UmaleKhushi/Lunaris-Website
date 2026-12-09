@@ -7,6 +7,21 @@ Lunaris is a frontend website developed using HTML5, CSS3, and JavaScript. It pr
 - CSS3 – Styling and responsive design
 - JavaScript – Interactive functionality
 
+## Project Structure
+
+The repository contains frontend files and Python-based components
+developed as part of the SIH project.
+
+### Frontend Execution
+Run `index.html` using Visual Studio Code Live Server.
+
+### Python Components
+Python files are retained for the project's backend or
+additional SIH-related functionality.
+
+To execute the Python components, refer to their respective
+dependencies and configuration files.
+
 ## How to Run the Project
 
 Follow these steps to run the website on your local desktop.
